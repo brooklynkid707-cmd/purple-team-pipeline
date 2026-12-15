@@ -1,3 +1,5 @@
+![Purple Team Pipeline](docs/images/cover.png)
+
 # Purple Team Pipeline
 
 **One command runs an adversary emulation from the ATT&CK plan to the incident report across an entire detection portfolio - and measures what was caught, what was missed, and how fast.**
